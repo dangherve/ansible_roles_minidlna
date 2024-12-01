@@ -1,0 +1,14 @@
+- name: Install required packages
+  apt:
+    name: minidlna
+    state: present
+    update_cache: yes
+
+- name:
+  template:
+    src: minidlna.conf.j2
+    dest : /etc/minidlna.conf
+    backup: no
+    mode: 0644
+  notify: restart minidlna
+

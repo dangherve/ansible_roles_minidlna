@@ -1,0 +1,8 @@
+
+- name: restart minidlna
+  service:
+    name: minidlna.service
+    state: restarted
+
+
+
